@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Property Work Orders</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <nav id="rail" aria-label="Pages">
+      <button class="nav on" data-page="home" title="Home"><span class="ico">🏠</span><span class="lbl">Home</span></button>
+      <button class="nav" data-page="queue" title="My Queue"><span class="ico">📋</span><span class="lbl">My Queue</span></button>
+      <button class="nav" data-page="hub" title="Work Order Hub"><span class="ico">🧰</span><span class="lbl">Hub</span></button>
+      <button class="nav" data-page="new" title="New work order"><span class="ico">＋</span><span class="lbl">New</span></button>
+      <button class="nav" data-page="email" title="Log an email request"><span class="ico">📧</span><span class="lbl">Email</span></button>
+      <button class="nav refresh" id="refresh" title="Refresh from the workbook"><span class="ico">⟳</span><span class="lbl">Refresh</span></button>
+    </nav>
+    <main id="main">
+      <header id="top">
+        <img id="logo" src="assets/logo.png" alt="Cushman &amp; Wakefield" onerror="this.style.display='none'">
+        <div>
+          <div id="prop">Loading…</div>
+          <div id="who-wrap">I am:
+            <select id="me" aria-label="Who is using this panel"></select>
+          </div>
+        </div>
+      </header>
+      <div id="banner"></div>
+      <div id="page"></div>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
